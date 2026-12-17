@@ -1,0 +1,13 @@
+name: ItemGuard
+version: 1.0.7
+main: net.domcraft.itemguard.ItemGuardPlugin
+api-version: '1.21'
+description: カスタムアイテムがバニラのレシピで素材として消費されるのを止める
+commands:
+  itemguard:
+    description: 設定の読み直しと、手持ちアイテムの判定確認
+    usage: /itemguard reload | check
+permissions:
+  itemguard.admin:
+    description: /itemguard を使える
+    default: op
